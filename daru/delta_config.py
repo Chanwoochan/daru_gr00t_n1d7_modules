@@ -46,8 +46,14 @@ daru_residual_config = {
             "head",
             "waist",
             "mob_comp",
+            "task_goal",
         ],
         action_configs=[
+            ActionConfig(
+                rep=ActionRepresentation.DELTA,
+                type=ActionType.NON_EEF,
+                format=ActionFormat.DEFAULT,
+            ),
             ActionConfig(
                 rep=ActionRepresentation.DELTA,
                 type=ActionType.NON_EEF,
